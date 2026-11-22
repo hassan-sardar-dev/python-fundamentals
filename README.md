@@ -24,6 +24,7 @@ python3 03-numbers/numbers.py
 python3 04-strings/strings.py
 python3 05-lists/lists.py
 python3 06-tuples/tuples.py
+python3 07-conditionals-loops/conditionals_loops.py
 ```
 
 Run the exercises the same way, then check your work against the solutions:
@@ -46,7 +47,7 @@ file uses only the Python standard library.
 | 04 | Strings | [04-strings](04-strings/README.md) | ✅ Done |
 | 05 | Lists | [05-lists](05-lists/README.md) | ✅ Done |
 | 06 | Tuples | [06-tuples](06-tuples/README.md) | ✅ Done |
-| 07 | Conditionals and Loops | — | Coming next |
+| 07 | Conditionals and Loops | [07-conditionals-loops](07-conditionals-loops/README.md) | ✅ Done |
 | 08 | Functions and Modules | — | Coming next |
 | 09 | Collections (Sets and Dictionaries) | — | Coming next |
 | 10 | File Handling and Exceptions | — | Coming next |
@@ -61,7 +62,7 @@ file uses only the Python standard library.
 4. ✅ **Strings** — indexing, slicing, f-strings, and every common method
 5. ✅ **Lists** — ordered, mutable, all 11 list methods, comprehension, copying vs aliasing
 6. ✅ **Tuples** — ordered, immutable, unpacking, tuple vs list
-7. **Conditionals and Loops** — `if` / `elif` / `else`, `for`, `while`
+7. ✅ **Conditionals and Loops** — `if` / `elif` / `else`, `for`, `while`, `break`, `continue`
 8. **Functions and Modules** — `def`, arguments, return values, imports
 9. **Collections (Sets and Dictionaries)** — sets and dictionaries in depth
 10. **File Handling and Exceptions** — reading/writing files, `try` / `except`

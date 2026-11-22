@@ -296,4 +296,4 @@ python3 exercises.py
 python3 solutions.py
 ```
 
-Next: Conditionals and Loops (coming next)
+Next: [Conditionals and Loops](../07-conditionals-loops/README.md)
