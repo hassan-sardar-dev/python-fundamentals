@@ -17,7 +17,7 @@ while True:
             'status': status,
             'id': item_id
         }
-        item_id += 1
+        item_id +=1
         print('Item added successfully.')
 
     # READ
