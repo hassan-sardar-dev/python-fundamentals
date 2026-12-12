@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — PSEB Pay</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-page">
+  <main class="dash-shell">
+
+    <header class="dash-top">
+      <a class="logo" href="dashboard.html"><span class="logo-mark"></span>PSEB&nbsp;Pay</a>
+      <button class="logout-btn" onclick="logout()">Log Out</button>
+    </header>
+
+    <!-- Success banner -->
+    <section class="success-banner">
+      <div>
+        <div class="check">✓</div>
+        <h2 id="welcomeTitle">Login successful!</h2>
+        <p id="welcomeText">Welcome to your dashboard. This is a simple demo dashboard — connect a real backend and database to make it a real product.</p>
+      </div>
+      <div class="balance-box">
+        <span>Total Balance</span>
+        <b>$897.00</b>
+        <small>▲ 12.5% this week</small>
+      </div>
+    </section>
+
+    <!-- Summary cards -->
+    <section class="cards">
+      <div class="card">
+        <span>Income</span>
+        <b>$950.00</b>
+        <small>▲ 8.2% vs last week</small>
+      </div>
+      <div class="card">
+        <span>Expenses</span>
+        <b>$320.50</b>
+        <small class="down">▼ 3.1% vs last week</small>
+      </div>
+      <div class="card">
+        <span>Pending Payments</span>
+        <b>$150.00</b>
+        <small>2 payments waiting</small>
+      </div>
+    </section>
+
+    <!-- Recent activity -->
+    <section class="panel">
+      <h3>Recent Activity</h3>
+
+      <div class="activity-row">
+        <div class="who"><div class="avatar">C</div><div><b>Client Payment</b><span>Today · Website project</span></div></div>
+        <div class="money plus">+$450.00</div>
+      </div>
+
+      <div class="activity-row">
+        <div class="who"><div class="avatar">H</div><div><b>Hosting Renewal</b><span>Yesterday · Server</span></div></div>
+        <div class="money">-$25.00</div>
+      </div>
+
+      <div class="activity-row">
+        <div class="who"><div class="avatar">F</div><div><b>Freelance Income</b><span>2 days ago · Automation work</span></div></div>
+        <div class="money plus">+$500.00</div>
+      </div>
+
+      <div class="activity-row">
+        <div class="who"><div class="avatar">T</div><div><b>Transfer to Bank</b><span>3 days ago · Completed</span></div></div>
+        <div class="money">-$200.00</div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Protect the dashboard: only open it after login
+    if (localStorage.getItem("PSEBLoggedIn") !== "yes") {
+      window.location.href = "login.html";
+    }
+
+    const user = JSON.parse(localStorage.getItem("PSEBUser") || "null");
+    const email = localStorage.getItem("PSEBLoginEmail") || "";
+
+    if (user && user.name) {
+      document.getElementById("welcomeTitle").textContent = "Login successful, " + user.name + "!";
+    }
+    if (email) {
+      document.getElementById("welcomeText").textContent =
+        "You are signed in as " + email + ". Welcome to your dashboard — this is a simple demo, connect a real backend and database to make it a real product.";
+    }
+
+    function logout() {
+      localStorage.removeItem("PSEBLoggedIn");
+      localStorage.removeItem("PSEBLoginEmail");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>
